@@ -2,4 +2,4 @@ profiles/
 tmp/
 __pycache__/
 *.pyc
-*.png
+/*.png
